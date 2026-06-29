@@ -1,0 +1,49 @@
+﻿node : file:///E:/ECC/src/co
+re/ecc-engine/key-generator.
+js:6
+At line:1 char:1
++ node src/cli/index.js 
+--help 2>&1 | Out-File 
+-FilePath error.txt -Enc ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~
+    + CategoryInfo          
+    : NotSpecified: (file:  
+  ///E:/ECC/...-generator   
+ .js:6:String) [], Remot    
+eException
+    + FullyQualifiedErrorId 
+    : NativeCommandError
+ 
+import { ec as EC } from 
+'elliptic';
+         ^^
+SyntaxError: Named export 
+'ec' not found. The 
+requested module 'elliptic' 
+is a CommonJS module, which 
+may not support all 
+module.exports as named 
+exports.
+CommonJS modules can always 
+be imported via the default 
+export, for example using:
+
+import pkg from 'elliptic';
+const { ec: EC } = pkg;
+
+    at #_instantiate (node:i
+nternal/modules/esm/module_j
+ob:254:21)
+    at async ModuleJob.run (
+node:internal/modules/esm/mo
+dule_job:369:5)
+    at async onImport.traceP
+romise.__proto__ (node:inter
+nal/modules/esm/loader:671:2
+6)
+    at async asyncRunEntryPo
+intWithESMLoader (node:inter
+nal/modules/run_main:101:5)
+
+Node.js v24.11.1

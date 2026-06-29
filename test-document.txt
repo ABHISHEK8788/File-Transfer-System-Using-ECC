@@ -1,0 +1,10 @@
+This is a test file for ECC encryption testing.
+It contains some sample text that will be encrypted using the ECC-FT system.
+
+Key features being tested:
+1. ECC Key Encryption (secp256k1)
+2. AES-256-GCM File Encryption
+3. Encryption Proof Generation
+4. Visual Progress Display
+
+End of test file.

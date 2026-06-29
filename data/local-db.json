@@ -1,0 +1,242 @@
+{
+  "users": [
+    {
+      "username": "alice",
+      "publicKey": "04f9769ba8c4adfd019e3efb5225b3a144afb6b9209f9005187cc45385c8f38f944f407e5e315004a678f83058f0823100ef2a82046d880557fe63440bcc0dd2a9",
+      "keyId": "legacy-file-key",
+      "createdAt": "2026-02-20T05:13:21.945Z",
+      "contacts": [],
+      "blockedUsers": [],
+      "online": false
+    },
+    {
+      "username": "bob",
+      "publicKey": "0413a1623b3689bbaa7bd5da97a6f7d0f04146d35114c18ebcb93760d9636b72dbbbf3766c2dbb1e6fe3ad7db6576faa2e079e97be7b992e28ba5555188d94ecdb",
+      "keyId": "legacy-file-key",
+      "createdAt": "2026-02-20T05:13:48.727Z",
+      "contacts": [],
+      "blockedUsers": [],
+      "online": true
+    }
+  ],
+  "transfers": [],
+  "contactRequests": [
+    {
+      "from": "alice",
+      "to": "bob",
+      "message": "",
+      "_id": "1771564428749",
+      "createdAt": "2026-02-20T05:13:48.749Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564450110",
+      "createdAt": "2026-02-20T05:14:10.110Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564457154",
+      "createdAt": "2026-02-20T05:14:17.154Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564457985",
+      "createdAt": "2026-02-20T05:14:17.985Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564458210",
+      "createdAt": "2026-02-20T05:14:18.210Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564458974",
+      "createdAt": "2026-02-20T05:14:18.974Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564461294",
+      "createdAt": "2026-02-20T05:14:21.294Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564471830",
+      "createdAt": "2026-02-20T05:14:31.830Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564481612",
+      "createdAt": "2026-02-20T05:14:41.612Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564481772",
+      "createdAt": "2026-02-20T05:14:41.772Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564481914",
+      "createdAt": "2026-02-20T05:14:41.914Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564482048",
+      "createdAt": "2026-02-20T05:14:42.048Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564482204",
+      "createdAt": "2026-02-20T05:14:42.204Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564482349",
+      "createdAt": "2026-02-20T05:14:42.349Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564482572",
+      "createdAt": "2026-02-20T05:14:42.572Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564482879",
+      "createdAt": "2026-02-20T05:14:42.879Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564483099",
+      "createdAt": "2026-02-20T05:14:43.100Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564490593",
+      "createdAt": "2026-02-20T05:14:50.593Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564493708",
+      "createdAt": "2026-02-20T05:14:53.708Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771564551681",
+      "createdAt": "2026-02-20T05:15:51.681Z"
+    },
+    {
+      "from": "alice",
+      "to": "bob",
+      "message": "",
+      "_id": "1771570650317",
+      "createdAt": "2026-02-20T06:57:30.318Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570666012",
+      "createdAt": "2026-02-20T06:57:46.012Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570667121",
+      "createdAt": "2026-02-20T06:57:47.121Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570667349",
+      "createdAt": "2026-02-20T06:57:47.349Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570668453",
+      "createdAt": "2026-02-20T06:57:48.453Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570677019",
+      "createdAt": "2026-02-20T06:57:57.019Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570680383",
+      "createdAt": "2026-02-20T06:58:00.383Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570706654",
+      "createdAt": "2026-02-20T06:58:26.654Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570707582",
+      "createdAt": "2026-02-20T06:58:27.582Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570707858",
+      "createdAt": "2026-02-20T06:58:27.858Z"
+    },
+    {
+      "from": "bob",
+      "to": "alice",
+      "message": "",
+      "_id": "1771570708048",
+      "createdAt": "2026-02-20T06:58:28.048Z"
+    }
+  ]
+}
